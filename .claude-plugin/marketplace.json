@@ -1,0 +1,21 @@
+{
+  "name": "docker-sandbox-mcp",
+  "owner": {
+    "name": "devdotbo"
+  },
+  "metadata": {
+    "description": "Universal Docker Sandbox isolation for MCP servers",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "sandbox-mcp",
+      "description": "Run any Docker MCP Toolkit server inside a Docker Sandbox VM for maximum isolation. Handles sandbox detection, image transfer, network lockdown, and gateway registration via DOCKER_HOST redirect.",
+      "version": "1.0.0",
+      "author": {
+        "name": "devdotbo"
+      },
+      "source": "./plugins/sandbox-mcp"
+    }
+  ]
+}

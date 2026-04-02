@@ -1,0 +1,8 @@
+{
+  "name": "sandbox-mcp",
+  "version": "1.0.0",
+  "description": "Run any Docker MCP Toolkit server inside a Docker Sandbox VM for maximum isolation. Handles sandbox detection, image transfer, network lockdown, and gateway registration via DOCKER_HOST redirect.",
+  "author": {
+    "name": "devdotbo"
+  }
+}
